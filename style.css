@@ -1,0 +1,50 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+/* voici le parent */
+.cards-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  border: 1px solid #ddd;
+  padding: 15px;
+  background: #fff;
+}
+
+.card h3{
+     margin: 0 0 10px;
+      font-size: 1rem; 
+}
+
+.card p{
+font-size: 0.8rem; 
+   color: #666; 
+}
+
+.footer { 
+  display: flex; 
+  align-items: center; 
+  gap: 10px; 
+  border-top: 1px solid #eee; 
+  padding-top: 10px; 
+}
+
+.footer img{
+   width: 25px;
+    height: 25px;
+     border-radius:4px; 
+}
+
+
+
+
+
+
+
